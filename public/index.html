@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUXORIA ITALIA — премиальная итальянская кухня с доставкой по Нижневартовску. Паста, пицца, ризотто от шеф-повара.">
+  <meta name="keywords" content="итальянская кухня, доставка еды, Нижневартовск, паста, пицца, ризотто, премиум ресторан">
+  <meta name="author" content="LUXORIA ITALIA">
+  <meta property="og:title" content="LUXORIA ITALIA — Италия, которая приезжает к вам">
+  <meta property="og:description" content="Премиальная итальянская кухня с доставкой по Нижневартовску">
+  <meta property="og:type" content="website">
+  
+  <title>LUXORIA ITALIA | Премиальная итальянская кухня в Нижневартовске</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#" class="logo">
+        <span class="logo__text">LUXORIA</span>
+        <span class="logo__accent">ITALIA</span>
+      </a>
+      
+      <nav class="nav" id="nav">
+        <a href="#menu" class="nav__link">Меню</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        
+        <button class="cart-btn" id="cartBtn" aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <span class="hero__subtitle">Niezhnevartovsk</span>
+      <h1 class="hero__title">
+        <span class="hero__title--gold">LUXORIA</span>
+        <span class="hero__title--white">ITALIA</span>
+      </h1>
+      <p class="hero__slogan">Италия, которая приезжает к вам</p>
+      <p class="hero__description">Премиальная итальянская кухня с доставкой по всему Нижневартовску</p>
+      <a href="#menu" class="btn btn--gold">
+        <span>Заказать</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero__scroll">
+      <span>Листайте вниз</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container about__container">
+      <div class="about__content">
+        <span class="section-label">О ресторане</span>
+        <h2 class="section-title">Искусство <span class="text-gold">итальянской</span> кухни</h2>
+        <p class="about__text">
+          LUXORIA ITALIA — это не просто доставка еды, это путешествие в сердце Италии. 
+          Наши шеф-повара используют только аутентичные ингредиенты, импортированные напрямую из Италии, 
+          чтобы создать для вас незабываемый гастрономический опыт.
+        </p>
+        <p class="about__text">
+          Каждое блюдо готовится с любовью и уважением к традициям итальянской кулинарии, 
+          сочетая вековые рецепты с современными техниками.
+        </p>
+        <div class="about__features">
+          <div class="feature">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="feature__content">
+              <h4>Премиум ингредиенты</h4>
+              <p>Импортируем напрямую из Италии</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <div class="feature__content">
+              <h4>Быстрая доставка</h4>
+              <p>По всему Нижневартовску от 45 минут</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <div class="feature__content">
+              <h4>Сделано с любовью</h4>
+              <p>Каждое блюдо — произведение искусства</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about__image">
+        <div class="about__image-wrapper">
+          <img src="https://p2.zoon.ru/preview/kOVRrVoCfhJM23B5ZIvHHw/940x400x85/1/d/a/original_5da71c7eee2abd0f036c4919_5da71e1bc503c.jpg" alt="Интерьер итальянского ресторана">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <span class="section-label">Наше меню</span>
+      <h2 class="section-title">Вкус <span class="text-gold">Италии</span></h2>
+      
+      <!-- Category Tabs -->
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-category="pasta">
+          <span>Паста</span>
+        </button>
+        <button class="menu__tab" data-category="pizza">
+          <span>Пицца</span>
+        </button>
+        <button class="menu__tab" data-category="risotto">
+          <span>Ризотто</span>
+        </button>
+        <button class="menu__tab" data-category="appetizers">
+          <span>Закуски</span>
+        </button>
+        <button class="menu__tab" data-category="desserts">
+          <span>Десерты</span>
+        </button>
+      </div>
+      
+      <!-- Menu Items -->
+      <div class="menu__grid" id="menuGrid">
+        <!-- Items will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <span class="section-label">Отзывы гостей</span>
+      <h2 class="section-title">Что говорят <span class="text-gold">клиенты</span></h2>
+      
+      <div class="reviews__grid">
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">А</div>
+            <div class="review-card__info">
+              <h4>Александр В.</h4>
+              <div class="review-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+          </div>
+          <p class="review-card__text">
+            Заказывал Truffle Tagliatelle — это нечто невероятное! Настоящий вкус Италии. 
+            Доставка быстрая, упаковка премиальная. Теперь только LUXORIA!
+          </p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">Е</div>
+            <div class="review-card__info">
+              <h4>Елена М.</h4>
+              <div class="review-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+          </div>
+          <p class="review-card__text">
+            Пицца Burrata превзошла все ожидания! Тонкое тесто, свежайшая буррата. 
+            Чувствуется, что готовят профессионалы. Рекомендую всем!
+          </p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">Д</div>
+            <div class="review-card__info">
+              <h4>Дмитрий К.</h4>
+              <div class="review-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+          </div>
+          <p class="review-card__text">
+            Регулярно заказываю для деловых встреч. Качество стабильно высокое, 
+            сервис на уровне. Tiramisu — лучший в городе!
+          </p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">О</div>
+            <div class="review-card__info">
+              <h4>Ольга С.</h4>
+              <div class="review-card__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+          </div>
+          <p class="review-card__text">
+            Впервые попробовала настоящий Risotto al Tartufo! Это божественно. 
+            Курьер вежливый, еда горячая. Обязательно буду заказывать ещё.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts Section -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <span class="section-label">Контакты</span>
+      <h2 class="section-title">Свяжитесь <span class="text-gold">с нами</span></h2>
+      
+      <div class="contacts__grid">
+        <div class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h4>Адрес</h4>
+          <p>г. Нижневартовск</p>
+          <span>Доставка по всему городу</span>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h4>Телефон</h4>
+          <p>+7 (999) 000-00-00</p>
+          <span>Ежедневно с 10:00 до 23:00</span>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h4>Время доставки</h4>
+          <p>от 45 минут</p>
+          <span>Бесплатно при заказе от 3000₽</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <a href="#" class="logo">
+            <span class="logo__text">LUXORIA</span>
+            <span class="logo__accent">ITALIA</span>
+          </a>
+          <p>Италия, которая приезжает к вам</p>
+        </div>
+        
+        <div class="footer__links">
+          <a href="#menu">Меню</a>
+          <a href="#about">О нас</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p>&copy; 2024 LUXORIA ITALIA. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar__content">
+      <div class="cart-sidebar__header">
+        <h3>Ваш заказ</h3>
+        <button class="cart-sidebar__close" id="cartClose">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      
+      <div class="cart-sidebar__items" id="cartItems">
+        <!-- Cart items will be here -->
+      </div>
+      
+      <div class="cart-sidebar__empty" id="cartEmpty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="9" cy="21" r="1"/>
+          <circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <p>Корзина пуста</p>
+        <a href="#menu" class="btn btn--outline">Перейти в меню</a>
+      </div>
+      
+      <div class="cart-sidebar__footer" id="cartFooter">
+        <div class="cart-sidebar__total">
+          <span>Итого:</span>
+          <span class="cart-sidebar__total-price" id="cartTotal">0 ₽</span>
+        </div>
+        <button class="btn btn--gold btn--full" id="checkoutBtn">
+          Оформить заказ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal__overlay" id="checkoutOverlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="checkoutClose">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      
+      <div class="checkout">
+        <h2 class="checkout__title">Оформление заказа</h2>
+        
+        <form class="checkout__form" id="checkoutForm">
+          <div class="checkout__section">
+            <h3>Контактные данные</h3>
+            <div class="form-group">
+              <label for="customerName">Имя *</label>
+              <input type="text" id="customerName" name="name" required placeholder="Ваше имя">
+            </div>
+            <div class="form-group">
+              <label for="customerPhone">Телефон *</label>
+              <input type="tel" id="customerPhone" name="phone" required placeholder="+7 (___) ___-__-__">
+            </div>
+          </div>
+          
+          <div class="checkout__section">
+            <h3>Доставка</h3>
+            <div class="form-group">
+              <label for="deliveryAddress">Адрес доставки *</label>
+              <textarea id="deliveryAddress" name="address" required placeholder="Улица, дом, квартира, подъезд, этаж"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="deliveryTime">Время доставки</label>
+              <select id="deliveryTime" name="time">
+                <option value="asap">Как можно быстрее (45-60 мин)</option>
+                <option value="18:00">Сегодня, 18:00</option>
+                <option value="19:00">Сегодня, 19:00</option>
+                <option value="20:00">Сегодня, 20:00</option>
+                <option value="21:00">Сегодня, 21:00</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="checkout__section">
+            <h3>Оплата</h3>
+            <div class="payment-methods">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="card" checked>
+                <span class="payment-option__card">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="1" y="4" width="22" height="16" rx="2"/>
+                    <path d="M1 10h22"/>
+                  </svg>
+                  <span>Картой онлайн</span>
+                </span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cash">
+                <span class="payment-option__card">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="2" y="6" width="20" height="12" rx="2"/>
+                    <circle cx="12" cy="12" r="2"/>
+                    <path d="M6 12h.01M18 12h.01"/>
+                  </svg>
+                  <span>При получении</span>
+                </span>
+              </label>
+            </div>
+          </div>
+          
+          <div class="checkout__summary">
+            <h3>Ваш заказ</h3>
+            <div id="checkoutItems"></div>
+            <div class="checkout__total">
+              <span>К оплате:</span>
+              <span id="checkoutTotal">0 ₽</span>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn--gold btn--full">
+            Подтвердить заказ
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div class="modal" id="paymentModal">
+    <div class="modal__overlay" id="paymentOverlay"></div>
+    <div class="modal__content modal__content--small">
+      <div class="payment">
+        <div class="payment__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="1" y="4" width="22" height="16" rx="2"/>
+            <path d="M1 10h22"/>
+          </svg>
+        </div>
+        <h2>Оплата заказа</h2>
+        <p class="payment__amount" id="paymentAmount">0 ₽</p>
+        
+        <form class="payment__form" id="paymentForm">
+          <div class="form-group">
+            <label for="cardNumber">Номер карты</label>
+            <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19">
+          </div>
+          <div class="payment__row">
+            <div class="form-group">
+              <label for="cardExpiry">Срок действия</label>
+              <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5">
+            </div>
+            <div class="form-group">
+              <label for="cardCvv">CVV</label>
+              <input type="text" id="cardCvv" placeholder="123" maxlength="3">
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn--gold btn--full">
+            Оплатить
+          </button>
+        </form>
+        
+        <p class="payment__note">Это демонстрационная форма оплаты. Реальные платежи не обрабатываются.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal">
+    <div class="modal__overlay" id="successOverlay"></div>
+    <div class="modal__content modal__content--small">
+      <div class="success">
+        <div class="success__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+        </div>
+        <h2>Заказ оформлен!</h2>
+        <p>Номер вашего заказа: <span id="orderNumber">#1000</span></p>
+        <p class="success__message">Менеджер свяжется с вами в ближайшее время для подтверждения.</p>
+        <button class="btn btn--gold btn--full" id="successClose">
+          Отлично
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat Assistant -->
+  <div class="chat" id="chat">
+    <button class="chat__toggle" id="chatToggle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+    </button>
+    
+    <div class="chat__window" id="chatWindow">
+      <div class="chat__header">
+        <h4>Помощник</h4>
+        <button class="chat__close" id="chatClose">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      
+      <div class="chat__messages" id="chatMessages">
+        <div class="chat__message chat__message--bot">
+          <p>Здравствуйте! Чем я могу помочь?</p>
+        </div>
+      </div>
+      
+      <div class="chat__quick-replies" id="chatQuickReplies">
+        <button class="chat__quick-reply" data-message="Где мой заказ">Где мой заказ</button>
+        <button class="chat__quick-reply" data-message="Сколько доставка">Сколько стоит доставка</button>
+        <button class="chat__quick-reply" data-message="Меню">Меню</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
